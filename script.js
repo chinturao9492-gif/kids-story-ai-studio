@@ -38,6 +38,7 @@ async function generateStory() {
 
     const raw = await response.text();
     let result;
+    console.log("API raw:", raw);
 
     try {
       result = JSON.parse(raw);
