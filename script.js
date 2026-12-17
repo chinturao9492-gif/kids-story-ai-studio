@@ -1,4 +1,4 @@
-const API_URL = "https://script.google.com/macros/s/AKfycbzrJkSSLTv4oZjeOGHpQg9p9z9imFRC7yptTNFp9ZGOBuam1UFqDcQ7zoKS1SiZSJ-B/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbza6vpe7Lz_bzEVBKAvON9sZVVSB6sSXZj62bnFROQBfhcxLlf9Ou3l-B_uF5xBe9d-/exec";
 
 const $ = id => document.getElementById(id);
 const cv = $("stage");
